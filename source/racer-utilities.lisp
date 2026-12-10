@@ -315,7 +315,7 @@ provided both list elements are totally ordered"
                      #+:ccl (and (eq test 'eq) '(:weak t))
                      #+:allegro '(:values :weak)
                      #+:lispworks '(:weak-kind t)
-		     #+:sbcl '(:weakness :key-or-value)
+		     #+:sbcl (list :weakness :key-or-value)
                      #-(or :ccl :allegro :lispworks :sbcl) nil)
                 #+(or :allegro :sbcl)
                 (and hash-function (list :hash-function hash-function))

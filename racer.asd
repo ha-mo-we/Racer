@@ -88,7 +88,7 @@
 #+:allegro
 (pushnew ':aserve *features*)
 
-#+(and :lispworks (not :application-generation))
+#+(and :lispworks (not :lispworks8) (not :application-generation))
 (pushnew :tracer-window *features*)
 
 
